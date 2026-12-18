@@ -1,6 +1,6 @@
 # Hidera ClearView
 
-Hidera ClearView [**5.0.0 Beta**](https://github.com/Vinarat0r/Hidera-ClearView/releases) lets you hide desktop icons, the Windows taskbar, and Rainmeter widgets with one shortcut.
+Hidera ClearView [**5.0.1 Beta**](https://github.com/Vinarat0r/Hidera-ClearView/releases) lets you hide desktop icons, the Windows taskbar, and Rainmeter widgets with one shortcut.
 
 > **The full source code for this project is currently being prepared and will be made publicly available here later.** Stay tuned for updates.
 ---
@@ -24,10 +24,10 @@ Click an empty spot on the desktop, then press **`Alt + F5`** to hide the taskba
 
 ## Configuration Settings
 
-<img width="1862" height="1096" alt="image" src="https://github.com/user-attachments/assets/736d5780-0bcb-48b6-b5eb-86892e1ac8cb" />
+<img width="1862" height="1096" alt="image" src="https://github.com/user-attachments/assets/68d3ee41-de6e-47ed-8696-5fe46501f104" />
 
 
-Click the system tray icon or launch Hidera again to open settings. Your theme is saved immediately. Click **Save & Apply Changes** to save other preferences.
+Click the system tray icon or launch Hidera again to open settings. Your theme is saved immediately. Click **Save & Apply Changes** to save other preferences. The three-line menu opens **Check for Updates** (GitHub Releases) and **Uninstall App**.
 
 * **Component Toggles:** Choose whether to hide the taskbar, desktop icons, or Rainmeter widgets. Smooth fades are optional. On Windows 10, desktop icons switch instantly.
 * **Hotkey Customization:** Choose an available key from **F1** to **F11**, or combine **Win**, **Alt**, or **Ctrl** with a letter. Hidera filters common conflicts and releases the shortcut when you switch to another app.
@@ -39,4 +39,4 @@ Click the system tray icon or launch Hidera again to open settings. Your theme i
 
 ## Notes & Community Support
 
-Hidera ClearView is developed and maintained by a solo developer. If you encounter unexpected behavior or want to help test the beta, please [open an issue](https://github.com/Vinarat0r/Hidera-ClearView/issues) or email **vinarator.supp@gmail.com**.
+Hidera ClearView is developed and maintained by a solo developer. If you encounter unexpected behavior, please [open an issue](https://github.com/Vinarat0r/Hidera-ClearView/issues) or email **vinarator.supp@gmail.com**.
