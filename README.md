@@ -36,7 +36,7 @@ Click the system tray icon or launch Hidera again to open settings. Your theme i
 * **Low Memory Usage:** Hidera used **less than 2 MB of RAM** in background tests on the developer’s PC with settings closed. Usage varies by system.
 
 ---
-https://www.virustotal.com/gui/file/847d11ca53aa326bf07c4ae34af03686349944040ad92e93acf0ff66c7a219d1
+### https://www.virustotal.com/gui/file/847d11ca53aa326bf07c4ae34af03686349944040ad92e93acf0ff66c7a219d1
 ---
 
 ## Notes & Community Support
