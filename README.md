@@ -1,8 +1,8 @@
 # Hidera ClearView
 
-Allows you to hide icons, the Windows taskbar, and other elements from the desktop for a clean look.
+Hidera ClearView **5.0.0 Beta** lets you hide desktop icons, the Windows taskbar, and Rainmeter widgets with one shortcut.
 
-> **The full source code for this project is currently being prepared and will be made publicly available here soon** Stay tuned for updates.
+> **The full source code for this project is currently being prepared and will be made publicly available here later.** Stay tuned for updates.
 ---
 
 ## About the Project
@@ -18,7 +18,7 @@ The program runs silently in the background and is currently **still in active d
 <img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/6db01165-53bd-4f5e-ba52-439748a8b5cc" />
 
 
-With a single hotkey trigger, you can instantly clear your workspace environment. By default, the application is pre-configured to respond to **`Alt + F5`** (You need to focus on your desktop).
+Click an empty spot on the desktop, then press **`Alt + F5`** to hide the taskbar and desktop icons. Press it again to bring them back. The shortcut and auto-hide work only while the desktop has focus.
 
 ---
 
@@ -27,15 +27,16 @@ With a single hotkey trigger, you can instantly clear your workspace environment
 <img width="1862" height="1096" alt="image" src="https://github.com/user-attachments/assets/736d5780-0bcb-48b6-b5eb-86892e1ac8cb" />
 
 
-You can completely customize your experience using the native built-in settings panel:
+Click the system tray icon or launch Hidera again to open settings. Your theme is saved immediately. Click **Save & Apply Changes** to save other preferences.
 
-* **Component Toggles:** Choose exactly what you want to disappear — the Windows Taskbar, standard Desktop Icons, or active Rainmeter widgets.
-* **Hotkey Customization:** Adjust the hotkey trigger conditions directly. You can toggle **Win** and **Alt** modifier checkboxes independently and pair them with any functional key from **F1** to **F12**.
-* **Smart Desktop Focus:** The global hotkey trigger safely validates active window classes. It fires **only** when you are interacting directly with the empty desktop space, staying completely non-intrusive during full-screen games, media players, or web browsers.
-* **Proactive RAM Efficiency:** After executing a visibility toggle, the background process actively flushes its memory working set down to a minimal profile of **~2 MB** or little more.
+* **Component Toggles:** Choose whether to hide the taskbar, desktop icons, or Rainmeter widgets. Smooth fades are optional. On Windows 10, desktop icons switch instantly.
+* **Hotkey Customization:** Choose an available key from **F1** to **F11**, or combine **Win**, **Alt**, or **Ctrl** with a letter. Hidera filters common conflicts and releases the shortcut when you switch to another app.
+* **Auto-hide on Inactivity:** Enable auto-hide to clear your desktop after a delay (10 seconds by default). Taskbars can hide independently on each monitor.
+* **Crash Protection:** Enable this option to restore hidden items if Hidera crashes. It is off by default.
+* **Low Memory Usage:** Hidera used **less than 2 MB of RAM** in background tests on the developer’s PC with settings closed. Usage varies by system.
 
 ---
 
 ## Notes & Community Support
 
-Hidera ClearView is developed and maintained by a solo developer. If you encounter unexpected behavior or want to participate in testing out early development builds, please feel free to open a ticket in the official repository or get in touch via email: **borsira428@gmail.com**.
+Hidera ClearView is developed and maintained by a solo developer. If you encounter unexpected behavior or want to help test the beta, please [open an issue](https://github.com/Vinarat0r/Hidera-ClearView/issues) or email **vinarator.supp@gmail.com**.
