@@ -2,8 +2,8 @@ Copyright (c) 2026 Vinarator (Vinarat0r) Support: vinarator.supp@gmail.com. All 
 
 TERMS AND CONDITIONS
 
-1. Source Viewing & Contributions
-The source code of Hidera ClearView is published for inspection, review, and personal learning. Users are welcome to review the implementation, submit bug reports, and propose feature pull requests to this official repository.
+1. Source Code and Feedback
+If made available, the source code of Hidera ClearView may be viewed for inspection, review, and personal learning. Please send feature suggestions, bug reports, and other feedback by email to vinarator.supp@gmail.com.
 
 2. Restrictions on Modifications and Redistribution
 You may NOT modify, alter, redistribute, sub-license, fork, or republish this software or its source code (in whole or in part) without explicit prior written authorization from the copyright holder (Vinarator). 
