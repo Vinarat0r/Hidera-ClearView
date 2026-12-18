@@ -24,7 +24,8 @@ With a single hotkey trigger, you can instantly clear your workspace environment
 
 ## Configuration Settings
 
-<img width="788" height="632" alt="image" src="https://github.com/user-attachments/assets/31317646-561c-4dbc-b006-46b3b49e159f" />
+<img width="1862" height="1096" alt="image" src="https://github.com/user-attachments/assets/736d5780-0bcb-48b6-b5eb-86892e1ac8cb" />
+
 
 You can completely customize your experience using the native built-in settings panel:
 
