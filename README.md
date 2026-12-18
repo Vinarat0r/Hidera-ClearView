@@ -1,6 +1,6 @@
 # Hidera ClearView
 
-Hidera ClearView **5.0.0 Beta** lets you hide desktop icons, the Windows taskbar, and Rainmeter widgets with one shortcut.
+Hidera ClearView [**5.0.0 Beta**](https://github.com/Vinarat0r/Hidera-ClearView/releases) lets you hide desktop icons, the Windows taskbar, and Rainmeter widgets with one shortcut.
 
 > **The full source code for this project is currently being prepared and will be made publicly available here later.** Stay tuned for updates.
 ---
