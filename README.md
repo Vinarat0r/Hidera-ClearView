@@ -20,6 +20,8 @@ The program runs silently in the background and is currently **still in active d
 
 Click an empty spot on the desktop, then press **`Alt + F5`** to hide the taskbar and desktop icons. Press it again to bring them back. The shortcut and auto-hide work only while the desktop has focus.
 
+<img width="704" height="396" alt="Hidera-demo" src="https://github.com/user-attachments/assets/800c026d-8e61-4a48-bc41-29748bda945a" />
+
 ---
 
 ## Configuration Settings
