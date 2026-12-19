@@ -33,7 +33,7 @@ Click the system tray icon or launch Hidera again to open settings. Your theme i
 * **Hotkey Customization:** Choose an available key from **F1** to **F11**, or combine **Win**, **Alt**, or **Ctrl** with a letter. Hidera filters common conflicts and releases the shortcut when you switch to another app.
 * **Auto-hide on Inactivity:** Enable auto-hide to clear your desktop after a delay (10 seconds by default). Taskbars can hide independently on each monitor.
 * **Crash Protection:** Enable this option to restore hidden items if Hidera crashes. It is off by default.
-* **Low Memory Usage:** Hidera used **less than 2 MB of RAM** in background tests on the developer’s PC with settings closed. Usage varies by system.
+* **Low Memory Usage:** Hidera used **less than ~2-4 MB of RAM** in background tests on the developer’s PC with settings closed. Usage varies by system.
 
 ---
 ##### [Virustotal analysis](https://www.virustotal.com/gui/file/847d11ca53aa326bf07c4ae34af03686349944040ad92e93acf0ff66c7a219d1)
